@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 50% 97%;
+    --foreground: 24 30% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 30% 12%;
+    --primary: 24 78% 38%;
+    --primary-foreground: 38 50% 97%;
+    --secondary: 28 35% 92%;
+    --secondary-foreground: 24 30% 18%;
+    --muted: 30 25% 94%;
+    --muted-foreground: 24 12% 42%;
+    --accent: 38 90% 55%;
+    --accent-foreground: 24 30% 12%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 38 50% 97%;
+    --border: 28 25% 86%;
+    --input: 28 25% 86%;
+    --ring: 24 78% 38%;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    --background: 24 25% 8%;
+    --foreground: 38 30% 94%;
+    --card: 24 25% 10%;
+    --card-foreground: 38 30% 94%;
+    --primary: 28 80% 55%;
+    --primary-foreground: 24 25% 8%;
+    --secondary: 24 18% 16%;
+    --secondary-foreground: 38 30% 94%;
+    --muted: 24 18% 14%;
+    --muted-foreground: 28 12% 65%;
+    --accent: 38 85% 55%;
+    --accent-foreground: 24 25% 8%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 38 30% 94%;
+    --border: 24 18% 20%;
+    --input: 24 18% 20%;
+    --ring: 28 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .hero-grain {
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(196, 117, 41, 0.18), transparent 45%),
+      radial-gradient(circle at 80% 60%, rgba(255, 196, 80, 0.22), transparent 50%);
+  }
+}
